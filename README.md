@@ -1,7 +1,3 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
 ## Setup
 
 This app authenticates with the YouTube Data API via Google OAuth, so it needs a Google Cloud OAuth client to run.
